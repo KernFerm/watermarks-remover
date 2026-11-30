@@ -16,6 +16,6 @@ accelerate==1.15.0
 controlnet-aux==0.0.10
 color-matcher==0.6.0
 safetensors==0.8.0
-huggingface_hub==2.4.0
+huggingface_hub==2.5.0
 Pillow==13.0.0
 piexif==1.1.3
